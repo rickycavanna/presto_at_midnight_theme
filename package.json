@@ -1,0 +1,23 @@
+{
+  "name": "presto-at-midnight",
+  "displayName": "Presto at Midnight",
+  "description": "A dark theme inspired by midnight coding sessions",
+  "version": "0.0.9",
+  "publisher": "eric-cavanna",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [{
+      "label": "Presto @ Midnight",
+      "uiTheme": "vs-dark",
+      "path": "./themes/presto-at-midnight-color-theme.json"
+    }]
+  },
+  "keywords": ["dark", "theme", "midnight", "monokai"],
+  "repository": {
+    "type": "git",
+    "url": "your-repo-url-here"
+  }
+}
