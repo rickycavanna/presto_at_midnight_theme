@@ -5,7 +5,7 @@ A dark theme for Visual Studio Code, inspired by late-night coding sessions, cat
 ## Installation from Github
 1. Clone of download this repository to your local machine.
 2. Copy the presto_at_midnight_theme folder to your VS Code extensions directory:
-  - Windows: %USERPROFILE%\.vscode\extensions\
+  - Windows: %USERPROFILE%\\.vscode\extensions\
   - macOS: ~/.vscode/extensions/
   - Linux: ~/.vscode/extensions/
 3. Restart VS Code.
